@@ -49,3 +49,11 @@ TubeAir 是适用于 Chrome 116+ 的 Manifest V3 扩展（0.9.0），支持 YouT
 广告位和接口会变化，第三方广告请求、与正片合并的广告及口播可能无法过滤。兜底时可能出现等待或录音静音段。若播放异常，请关闭开关并刷新页面。
 
 用上述独立 Chrome 测试环境运行 `HEADED=1 YT_AD_TEST=1 node tools/chrome-e2e.mjs`，在提示时允许 YouTube 访问权限。测试使用本地模拟页面，检查广告位、延迟出现的跳过按钮、原有静音状态、页面重载和关闭开关时的恢复。
+
+## 安装发布版
+
+从 [GitHub Releases](https://github.com/n2ns/tubeair/releases/latest) 下载 `TubeAir-v版本号.zip` 并解压。在 Chrome 的扩展程序页开启开发者模式，点击「加载已解压的扩展程序」，选中直接包含 `manifest.json` 的目录。
+
+## 发布新版本
+
+保持 `package.json` 和 `extension/manifest.json` 的版本号一致。提交并推送代码后，推送对应的 `v主版本.次版本.修订号` 标签。GitHub Actions 会核对版本、运行检查及测试，将该提交中 `extension/` 下的文件打包，按提交记录生成更新日志，并发布到 GitHub Releases。工作流不会提交到 Chrome 应用商店。
