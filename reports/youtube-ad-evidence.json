@@ -1,0 +1,2160 @@
+{
+ "schema": {
+  "rows": [
+   "performance_s",
+   "video_s",
+   "url_video_id",
+   "duration_s",
+   "ad_class",
+   "paused",
+   "muted",
+   "rate",
+   "css_filter",
+   "readyState",
+   "tab_visibility",
+   "media_error"
+  ],
+  "events": [
+   "performance_s",
+   "event",
+   "video_s"
+  ],
+  "resources": [
+   "performance_s",
+   "host",
+   "path",
+   "initiator",
+   "responseStatus"
+  ],
+  "note": "200ms samples; transitions and ~5s checkpoints. URL may change before media. Network entries from rolling snapshots, deduplicated by exported fields. URL query strings excluded."
+ },
+ "sessions": [
+  {
+   "key": "A",
+   "events": [
+    [
+     64.69,
+     "pause",
+     512.81
+    ],
+    [
+     71.3,
+     "playing",
+     512.89
+    ],
+    [
+     75.24,
+     "waiting",
+     0
+    ],
+    [
+     75.4,
+     "playing",
+     0
+    ],
+    [
+     83.24,
+     "waiting",
+     0
+    ],
+    [
+     83.52,
+     "volumechange",
+     0
+    ],
+    [
+     83.56,
+     "playing",
+     0
+    ],
+    [
+     92.8,
+     "waiting",
+     0
+    ],
+    [
+     97.06,
+     "playing",
+     0
+    ],
+    [
+     98.54,
+     "seeking",
+     890
+    ],
+    [
+     98.54,
+     "waiting",
+     890
+    ],
+    [
+     98.67,
+     "seeked",
+     890
+    ],
+    [
+     98.67,
+     "playing",
+     890
+    ]
+   ],
+   "origin": 1797880669074.2,
+   "resources": [
+    [
+     2.28,
+     "www.youtube.com",
+     "/youtubei/v1/next",
+     "fetch",
+     200
+    ],
+    [
+     3.82,
+     "www.youtube.com",
+     "/youtubei/v1/player/heartbeat",
+     "xmlhttprequest",
+     200
+    ],
+    [
+     63.89,
+     "www.youtube.com",
+     "/youtubei/v1/player/heartbeat",
+     "xmlhttprequest",
+     200
+    ],
+    [
+     75.06,
+     "www.youtube.com",
+     "/youtubei/v1/get_watch",
+     "fetch",
+     200
+    ],
+    [
+     75.47,
+     "www.youtube.com",
+     "/ptracking",
+     "fetch",
+     204
+    ],
+    [
+     75.85,
+     "googleads.g.doubleclick.net",
+     "/pagead/id",
+     "xmlhttprequest",
+     200
+    ],
+    [
+     76.61,
+     "www.youtube.com",
+     "/youtubei/v1/next",
+     "fetch",
+     200
+    ],
+    [
+     78.48,
+     "www.youtube.com",
+     "/youtubei/v1/player/heartbeat",
+     "xmlhttprequest",
+     200
+    ],
+    [
+     83.07,
+     "www.youtube.com",
+     "/youtubei/v1/get_watch",
+     "fetch",
+     200
+    ],
+    [
+     83.64,
+     "www.youtube.com",
+     "/ptracking",
+     "fetch",
+     204
+    ],
+    [
+     83.92,
+     "googleads.g.doubleclick.net",
+     "/pagead/id",
+     "xmlhttprequest",
+     200
+    ],
+    [
+     84.73,
+     "www.youtube.com",
+     "/youtubei/v1/next",
+     "fetch",
+     200
+    ],
+    [
+     92.38,
+     "www.youtube.com",
+     "/youtubei/v1/get_watch",
+     "fetch",
+     200
+    ],
+    [
+     93.91,
+     "googleads.g.doubleclick.net",
+     "/pagead/id",
+     "xmlhttprequest",
+     200
+    ],
+    [
+     94.69,
+     "www.youtube.com",
+     "/youtubei/v1/next",
+     "fetch",
+     200
+    ],
+    [
+     97.13,
+     "www.youtube.com",
+     "/ptracking",
+     "fetch",
+     204
+    ]
+   ],
+   "rows": [
+    [
+     20.19,
+     468.32,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     25.19,
+     473.32,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     30.19,
+     478.32,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     35.19,
+     483.32,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     40.19,
+     488.32,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     45.19,
+     493.32,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     50.19,
+     498.32,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     55.19,
+     503.32,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     60.19,
+     508.32,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     64.8,
+     512.81,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     true,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     69.79,
+     512.81,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     true,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     71.39,
+     512.9,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     75.19,
+     516.7,
+     "M4UIIL0FzVc",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     75.39,
+     0,
+     "M4UIIL0FzVc",
+     211.16,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     1,
+     "visible",
+     false
+    ],
+    [
+     75.71,
+     0.24,
+     "M4UIIL0FzVc",
+     211.16,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     80.79,
+     5.32,
+     "M4UIIL0FzVc",
+     211.16,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     83.19,
+     7.72,
+     "bYgero72SXw",
+     211.16,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     83.39,
+     0,
+     "bYgero72SXw",
+     211,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     0,
+     "visible",
+     false
+    ],
+    [
+     83.59,
+     0.02,
+     "bYgero72SXw",
+     211.16,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     88.59,
+     4.98,
+     "bYgero72SXw",
+     211.16,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     92.39,
+     8.78,
+     "eKDz52TVyg8",
+     211.16,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     92.81,
+     0,
+     "eKDz52TVyg8",
+     null,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     0,
+     "visible",
+     false
+    ],
+    [
+     92.99,
+     0,
+     "eKDz52TVyg8",
+     5919,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     0,
+     "visible",
+     false
+    ],
+    [
+     97.19,
+     0.06,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     98.59,
+     890,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     1,
+     "visible",
+     false
+    ],
+    [
+     98.79,
+     890.06,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     103.79,
+     895.06,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     108.79,
+     900.06,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     113.79,
+     905.06,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     118.79,
+     910.06,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ]
+   ],
+   "utc": "2026-12-21T19:18:09.262Z"
+  },
+  {
+   "key": "B",
+   "metadata": {
+    "active": true,
+    "id": "0FF0Pp9YTIs",
+    "inline": true,
+    "keys": [],
+    "left": [],
+    "timecodes": [
+     "\"startTimeMs\":\"0"
+    ]
+   },
+   "events": [],
+   "origin": 1797880792152.6,
+   "resources": [
+    [
+     2.11,
+     "www.youtube.com",
+     "/youtubei/v1/next",
+     "fetch",
+     200
+    ],
+    [
+     3.51,
+     "www.youtube.com",
+     "/youtubei/v1/player/heartbeat",
+     "xmlhttprequest",
+     200
+    ]
+   ],
+   "rows": [
+    [
+     2.83,
+     581.27,
+     "0FF0Pp9YTIs",
+     2557.6,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     7.84,
+     586.28,
+     "0FF0Pp9YTIs",
+     2557.6,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     12.84,
+     591.28,
+     "0FF0Pp9YTIs",
+     2557.6,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     17.84,
+     596.28,
+     "0FF0Pp9YTIs",
+     2557.6,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     22.84,
+     601.28,
+     "0FF0Pp9YTIs",
+     2557.6,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ]
+   ],
+   "utc": "2026-12-21T19:19:54.981Z"
+  },
+  {
+   "key": "C",
+   "metadata": {
+    "active": true,
+    "id": "e3ygHmKREnk",
+    "inline": true,
+    "keys": [],
+    "left": [],
+    "timecodes": []
+   },
+   "events": [
+    [
+     7.77,
+     "seeking",
+     359
+    ],
+    [
+     7.77,
+     "waiting",
+     359
+    ],
+    [
+     8.44,
+     "seeked",
+     359
+    ],
+    [
+     8.44,
+     "playing",
+     359
+    ]
+   ],
+   "origin": 1797880819180,
+   "resources": [
+    [
+     2.12,
+     "www.youtube.com",
+     "/youtubei/v1/next",
+     "fetch",
+     200
+    ],
+    [
+     3.97,
+     "www.youtube.com",
+     "/youtubei/v1/player/heartbeat",
+     "xmlhttprequest",
+     200
+    ]
+   ],
+   "rows": [
+    [
+     2.78,
+     1.83,
+     "e3ygHmKREnk",
+     752.42,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     7.78,
+     359,
+     "e3ygHmKREnk",
+     752.42,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     1,
+     "visible",
+     false
+    ],
+    [
+     8.58,
+     359.08,
+     "e3ygHmKREnk",
+     752.42,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     13.59,
+     364.08,
+     "e3ygHmKREnk",
+     752.42,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     18.59,
+     369.08,
+     "e3ygHmKREnk",
+     752.42,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     23.59,
+     374.08,
+     "e3ygHmKREnk",
+     752.42,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ]
+   ],
+   "utc": "2026-12-21T19:20:21.964Z"
+  },
+  {
+   "key": "D",
+   "metadata": {
+    "active": true,
+    "id": "0e3GPea1Tyg",
+    "inline": true,
+    "keys": [],
+    "left": [],
+    "timecodes": []
+   },
+   "events": [],
+   "origin": 1797880844620.7,
+   "resources": [
+    [
+     2.36,
+     "www.youtube.com",
+     "/youtubei/v1/next",
+     "fetch",
+     200
+    ],
+    [
+     3.19,
+     "www.youtube.com",
+     "/youtubei/v1/player/heartbeat",
+     "xmlhttprequest",
+     200
+    ]
+   ],
+   "rows": [
+    [
+     2.91,
+     497.66,
+     "0e3GPea1Tyg",
+     1541.22,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ]
+   ],
+   "utc": "2026-12-21T19:20:47.529Z"
+  },
+  {
+   "key": "E",
+   "metadata": {
+    "active": true,
+    "id": "kJQP7kiw5Fk",
+    "inline": true,
+    "keys": [
+     "adPlacements",
+     "playerAds",
+     "adSlots",
+     "instreamVideoAdRenderer",
+     "adBreakServiceRenderer"
+    ],
+    "left": [],
+    "timecodes": [
+     "\"startTimeMs\":\"0",
+     "\"slotType\":\"SLOT_TYPE_PLAYER_BYTES",
+     "\"slotType\":\"SLOT_TYPE_ABOVE_FEED",
+     "\"slotType\":\"SLOT_TYPE_PLAYER_BYTES",
+     "\"slotType\":\"SLOT_TYPE_ABOVE_FEED",
+     "\"slotType\":\"SLOT_TYPE_PLAYER_BYTES",
+     "\"slotType\":\"SLOT_TYPE_ABOVE_FEED",
+     "\"slotType\":\"SLOT_TYPE_PLAYER_BYTES",
+     "\"slotType\":\"SLOT_TYPE_IN_PLAYER",
+     "\"slotType\":\"SLOT_TYPE_IN_PLAYER",
+     "\"slotType\":\"SLOT_TYPE_IN_PLAYER",
+     "\"slotType\":\"SLOT_TYPE_IN_PLAYER"
+    ]
+   },
+   "events": [
+    [
+     5.25,
+     "playing",
+     0
+    ]
+   ],
+   "origin": 1797880853079.3,
+   "resources": [
+    [
+     2.27,
+     "www.youtube.com",
+     "/youtubei/v1/next",
+     "fetch",
+     200
+    ],
+    [
+     5.36,
+     "www.youtube.com",
+     "/ptracking",
+     "fetch",
+     204
+    ],
+    [
+     5.36,
+     "www.google.com",
+     "/pagead/1p-user-list/962985656/",
+     "img",
+     0
+    ]
+   ],
+   "rows": [
+    [
+     2.88,
+     0,
+     "kJQP7kiw5Fk",
+     282,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     0,
+     "visible",
+     false
+    ],
+    [
+     5.28,
+     0.02,
+     "kJQP7kiw5Fk",
+     281.52,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     10.28,
+     4.96,
+     "kJQP7kiw5Fk",
+     281.52,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     15.28,
+     9.96,
+     "kJQP7kiw5Fk",
+     281.52,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ]
+   ],
+   "utc": "2026-12-21T19:20:55.958Z"
+  },
+  {
+   "key": "F",
+   "metadata": {
+    "active": true,
+    "id": "eKDz52TVyg8",
+    "inline": true,
+    "keys": [
+     "adPlacements",
+     "playerAds",
+     "adSlots",
+     "instreamVideoAdRenderer",
+     "adBreakServiceRenderer"
+    ],
+    "left": [],
+    "filteredKeys": [
+     "adPlacements",
+     "playerAds",
+     "adSlots"
+    ],
+    "inlineSlotRenderers": 9,
+    "kind": "AD_PLACEMENT_KIND_MILLISECONDS",
+    "position": 908.103794,
+    "rangesMs": [
+     [
+      206829,
+      473251
+     ],
+     [
+      473251,
+      711813
+     ],
+     [
+      711813,
+      955259
+     ],
+     [
+      955259,
+      1172155
+     ],
+     [
+      1172155,
+      1437441
+     ],
+     [
+      1437441,
+      1676458
+     ],
+     [
+      1676458,
+      1935375
+     ],
+     [
+      1935375,
+      2140212
+     ],
+     [
+      2140212,
+      2399122
+     ],
+     [
+      2399122,
+      2640184
+     ],
+     [
+      2640184,
+      2863891
+     ],
+     [
+      2863891,
+      3307810
+     ],
+     [
+      3307810,
+      3468566
+     ],
+     [
+      3468566,
+      3809172
+     ],
+     [
+      3809172,
+      4064839
+     ],
+     [
+      4064839,
+      4256511
+     ],
+     [
+      4256511,
+      4480430
+     ],
+     [
+      4480430,
+      4721807
+     ],
+     [
+      4721807,
+      4937979
+     ],
+     [
+      4937979,
+      5164424
+     ],
+     [
+      5164424,
+      5441841
+     ],
+     [
+      5441841,
+      5683111
+     ]
+    ]
+   },
+   "events": [
+    [
+     68.83,
+     "seeking",
+     197
+    ],
+    [
+     68.84,
+     "waiting",
+     197
+    ],
+    [
+     69.04,
+     "seeked",
+     197
+    ],
+    [
+     69.04,
+     "playing",
+     197
+    ]
+   ],
+   "origin": 1797880868481.2,
+   "resources": [
+    [
+     2.44,
+     "www.youtube.com",
+     "/youtubei/v1/next",
+     "fetch",
+     200
+    ]
+   ],
+   "rows": [
+    [
+     2.89,
+     895.65,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     7.89,
+     900.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     12.89,
+     905.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     17.89,
+     910.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     22.89,
+     915.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     27.89,
+     920.65,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     32.89,
+     925.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     37.89,
+     930.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     42.89,
+     935.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     47.89,
+     940.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     52.89,
+     945.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     57.89,
+     950.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     62.89,
+     955.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     67.89,
+     960.66,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     68.89,
+     197,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     1,
+     "visible",
+     false
+    ],
+    [
+     69.09,
+     197.02,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     74.09,
+     201.97,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     79.09,
+     206.97,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     84.09,
+     211.97,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ],
+    [
+     89.09,
+     216.97,
+     "eKDz52TVyg8",
+     5918.98,
+     false,
+     false,
+     false,
+     1,
+     "none",
+     4,
+     "visible",
+     false
+    ]
+   ],
+   "utc": "2026-12-21T19:21:11.369Z"
+  }
+ ],
+ "network": [
+  {
+   "status": "failed",
+   "method": "GET",
+   "host": "static.doubleclick.net",
+   "route": "other",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:49.949"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:50.067"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:50.217"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:50.217"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:50.957"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "other",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:51.055"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:51.096"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:51.142"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:51.205"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/next",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:51.351"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/player/heartbeat",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:52.892"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/player/heartbeat",
+   "blocked": false,
+   "probe": false,
+   "time": "19:18:52.969"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/get_watch",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:04.138"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:04.920"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/next",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:05.682"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/player/heartbeat",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:07.554"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/get_watch",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:12.150"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:12.999"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/next",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:13.800"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/get_watch",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:21.452"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:22.984"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/next",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:23.766"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:52.924"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "static.doubleclick.net",
+   "route": "other",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:53.076"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:53.172"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:53.172"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:53.670"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "other",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:53.782"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:53.782"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:53.815"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:53.842"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:53.923"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/next",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:54.266"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/player/heartbeat",
+   "blocked": false,
+   "probe": false,
+   "time": "19:19:55.661"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:17:51.055"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:19.911"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:20.192"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:20.192"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:20.583"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/next",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:21.301"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/player/heartbeat",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:23.151"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:45.485"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:45.860"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:45.880"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:45.880"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:46.151"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "other",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:46.151"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:46.220"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:46.314"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:46.338"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/next",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:46.984"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/player/heartbeat",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:47.815"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:54.084"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:54.252"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:54.252"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:54.735"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/next",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:55.350"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:58.439"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:58.517"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "other",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:58.565"
+  },
+  {
+   "status": "302",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:58.652"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/1p-user-list",
+   "blocked": false,
+   "probe": false,
+   "time": "19:20:58.733"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:21:09.371"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:21:09.836"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "www.google.com.kh",
+   "route": "/pagead/lvz",
+   "blocked": false,
+   "probe": false,
+   "time": "19:21:09.836"
+  },
+  {
+   "status": "200",
+   "method": "GET",
+   "host": "googleads.g.doubleclick.net",
+   "route": "/pagead/id",
+   "blocked": false,
+   "probe": false,
+   "time": "19:21:10.222"
+  },
+  {
+   "status": "200",
+   "method": "POST",
+   "host": "www.youtube.com",
+   "route": "/youtubei/v1/next",
+   "blocked": false,
+   "probe": false,
+   "time": "19:21:10.918"
+  }
+ ],
+ "probe": {
+  "method": "HEAD",
+  "credentials": "omit",
+  "cache": "no-store",
+  "marker": "yt_tab_audio_check",
+  "results": [
+   [
+    "/pagead/yt-tab-audio-check",
+    "Failed to fetch"
+   ],
+   [
+    "/get_midroll_info",
+    "Failed to fetch"
+   ],
+   [
+    "/youtubei/v1/player/ad_break",
+    "Failed to fetch"
+   ],
+   [
+    "/robots.txt",
+    200
+   ]
+  ],
+  "logs": [
+   {
+    "status": "failed",
+    "method": "HEAD",
+    "host": "www.youtube.com",
+    "route": "/pagead/yt-tab-audio-check",
+    "blocked": true,
+    "probe": true,
+    "time": "19:22:41.368"
+   },
+   {
+    "status": "failed",
+    "method": "HEAD",
+    "host": "www.youtube.com",
+    "route": "/get_midroll_info",
+    "blocked": true,
+    "probe": true,
+    "time": "19:22:41.369"
+   },
+   {
+    "status": "failed",
+    "method": "HEAD",
+    "host": "www.youtube.com",
+    "route": "/youtubei/v1/player/ad_break",
+    "blocked": true,
+    "probe": true,
+    "time": "19:22:41.369"
+   },
+   {
+    "status": "200",
+    "method": "HEAD",
+    "host": "www.youtube.com",
+    "route": "/robots.txt",
+    "blocked": false,
+    "probe": true,
+    "time": "19:22:41.369"
+   }
+  ]
+ }
+}

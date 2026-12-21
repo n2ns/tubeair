@@ -1,0 +1,245 @@
+{
+  "extName": {
+    "message": "YouTube 分頁錄音"
+  },
+  "extDescription": {
+    "message": "只錄目前 YouTube 分頁，儲存為 M4A 或 WAV，不錄麥克風。"
+  },
+  "openPanel": {
+    "message": "開啟錄音側欄"
+  },
+  "hero": {
+    "message": "分頁錄音"
+  },
+  "settingsTab": {
+    "message": "設定"
+  },
+  "historyTab": {
+    "message": "錄音記錄"
+  },
+  "sections": {
+    "message": "錄音面板分頁"
+  },
+  "recordControls": {
+    "message": "錄音控制"
+  },
+  "checking": {
+    "message": "正在檢查分頁…"
+  },
+  "elapsed": {
+    "message": "錄音時間"
+  },
+  "record": {
+    "message": "開始錄音"
+  },
+  "recordFull": {
+    "message": "錄完整首"
+  },
+  "fullHelp": {
+    "message": "從頭播放目前的影片，播完自動儲存。支援一般 YouTube 影片頁面，不含播放清單。"
+  },
+  "recordHelp": {
+    "message": "只錄目前 YouTube 分頁，不錄麥克風。"
+  },
+  "recordSettings": {
+    "message": "錄音設定"
+  },
+  "playOnRecord": {
+    "message": "開始錄音時同步播放"
+  },
+  "playHelp": {
+    "message": "只播放目前暫停的影片，不會暫停正在播放的影片。"
+  },
+  "fileSettings": {
+    "message": "檔案設定"
+  },
+  "format": {
+    "message": "音軌格式"
+  },
+  "auto": {
+    "message": "自動 · 優先使用 M4A"
+  },
+  "formatHelp": {
+    "message": "M4A 檔案較小；WAV 適合匯入剪輯軟體。"
+  },
+  "folder": {
+    "message": "下載子資料夾"
+  },
+  "folderHelp": {
+    "message": "在 Chrome 預設下載資料夾下。留空會直接儲存到下載資料夾。"
+  },
+  "folderError": {
+    "message": "請填相對資料夾名稱，例如「影片/音軌」，不要填絕對路徑或上層資料夾。"
+  },
+  "saveAs": {
+    "message": "每次詢問儲存位置"
+  },
+  "saveAsHelp": {
+    "message": "開啟後，每次可手動選擇位置或更改檔名。"
+  },
+  "save": {
+    "message": "儲存設定"
+  },
+  "reset": {
+    "message": "還原預設值"
+  },
+  "instructions": {
+    "message": "如何錄音？"
+  },
+  "instructionText": {
+    "message": "在 YouTube 影片頁面點選擴充功能圖示開啟側欄。設定從下次錄音開始生效。"
+  },
+  "loadSettingsFailed": {
+    "message": "無法讀取設定，請重新開啟側欄。"
+  },
+  "settingsSaved": {
+    "message": "已儲存 · 下次錄音生效"
+  },
+  "settingsSaveFailed": {
+    "message": "無法儲存設定，請再試一次。"
+  },
+  "settingsReset": {
+    "message": "已還原預設值 · 下次錄音生效"
+  },
+  "settingsResetFailed": {
+    "message": "無法還原預設值，請再試一次。"
+  },
+  "stateBlocked": {
+    "message": "等待影片分頁"
+  },
+  "stateIdle": {
+    "message": "就緒"
+  },
+  "stateStarting": {
+    "message": "正在準備…"
+  },
+  "stateRecording": {
+    "message": "錄音中"
+  },
+  "stateSaving": {
+    "message": "正在儲存…"
+  },
+  "stop": {
+    "message": "停止並儲存"
+  },
+  "noActiveTab": {
+    "message": "找不到目前的分頁。"
+  },
+  "stateError": {
+    "message": "無法讀取錄音狀態，請重新開啟側欄。"
+  },
+  "actionFailed": {
+    "message": "無法完成操作，請再試一次。"
+  },
+  "otherTab": {
+    "message": "另一個分頁正在錄音，請回到該分頁停止錄音。"
+  },
+  "openVideo": {
+    "message": "開啟 YouTube 影片，再點選工具列上的擴充功能圖示。"
+  },
+  "saveSubmitted": {
+    "message": "已交給 Chrome 儲存，可在下載記錄中查看。"
+  },
+  "retryRecording": {
+    "message": "無法錄音，可以再試一次。"
+  },
+  "switchVideo": {
+    "message": "請切換至要錄音的 YouTube 影片分頁。"
+  },
+  "badgeSaving": {
+    "message": "正在儲存音軌"
+  },
+  "captureReason": {
+    "message": "使用者開始錄音後，只錄指定 YouTube 分頁的播放聲。"
+  },
+  "pageChanged": {
+    "message": "正在切換影片頁面，請返回影片頁面再試一次。"
+  },
+  "captureFailed": {
+    "message": "無法取得分頁音訊。"
+  },
+  "badgeRecording": {
+    "message": "錄音中：請在側欄點選停止並儲存"
+  },
+  "playManually": {
+    "message": "已開始錄音，若影片未繼續播放，請手動點選播放。"
+  },
+  "nothingSaved": {
+    "message": "未儲存音軌。"
+  },
+  "fullUnavailable": {
+    "message": "在播放清單之外開啟一般 YouTube 影片，即可從頭錄到尾。"
+  },
+  "playerUnavailable": {
+    "message": "播放器尚未準備好從頭播放，請等影片載入後再試一次。"
+  },
+  "adPlaying": {
+    "message": "正在播放廣告，請等影片開始後再試一次。"
+  },
+  "disableLoop": {
+    "message": "請關閉循環播放後再試一次。"
+  },
+  "playFailed": {
+    "message": "影片未能播放，未儲存錄音。"
+  },
+  "wholeTooLong": {
+    "message": "影片超過所選格式的錄音上限。請改用 M4A 或只錄一段。"
+  },
+  "fullActive": {
+    "message": "正在從頭錄音，影片播完自動儲存。"
+  },
+  "historyEmpty": {
+    "message": "尚無錄音記錄，儲存後會顯示在這裡。"
+  },
+  "historyHelp": {
+    "message": "這個 Chrome 設定檔中由本擴充功能錄製的最近記錄。"
+  },
+  "historyError": {
+    "message": "無法讀取錄音記錄。"
+  },
+  "sourceUrl": {
+    "message": "原始網址"
+  },
+  "downloadProgress": {
+    "message": "儲存中…"
+  },
+  "downloadInterrupted": {
+    "message": "未完成儲存"
+  },
+  "fileMissing": {
+    "message": "檔案無法使用"
+  },
+  "showFile": {
+    "message": "在資料夾中顯示"
+  },
+  "audioNotSupported": {
+    "message": "目前錄音格式無法使用，請試試 WAV。"
+  },
+  "localeTag": {
+    "message": "zh-Hant"
+  },
+  "language": {
+    "message": "語言"
+  },
+  "followChrome": {
+    "message": "跟隨 Chrome"
+  },
+  "languageHelp": {
+    "message": "立即生效，只變更此擴充功能的顯示語言。"
+  },
+  "languageSaved": {
+    "message": "語言已更新。"
+  },
+  "languageError": {
+    "message": "無法儲存語言，請再試一次。"
+  },
+  "blockAds": {
+    "message": "封鎖 YouTube 廣告"
+  },
+  "adsHelp": {
+    "message": "自動封鎖廣告請求並過濾播放器廣告資料。其餘影片廣告會靜音並嘗試略過。"
+  },
+  "adsError": {
+    "message": "請檢查 YouTube 網站存取權限後重試。"
+  }
+}

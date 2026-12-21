@@ -1,0 +1,245 @@
+{
+  "extName": {
+    "message": "YouTube 标签页录音"
+  },
+  "extDescription": {
+    "message": "只录当前 YouTube 标签页，保存为 M4A 或 WAV，不录麦克风。"
+  },
+  "openPanel": {
+    "message": "打开录音侧边栏"
+  },
+  "hero": {
+    "message": "标签页录音"
+  },
+  "settingsTab": {
+    "message": "设置"
+  },
+  "historyTab": {
+    "message": "录制历史"
+  },
+  "sections": {
+    "message": "录音面板分页"
+  },
+  "recordControls": {
+    "message": "录音控制"
+  },
+  "checking": {
+    "message": "正在检查标签页…"
+  },
+  "elapsed": {
+    "message": "录音时长"
+  },
+  "record": {
+    "message": "开始录音"
+  },
+  "recordFull": {
+    "message": "录完整首"
+  },
+  "fullHelp": {
+    "message": "从头播放当前视频，播完自动保存。支持普通 YouTube 视频页，不含播放列表。"
+  },
+  "recordHelp": {
+    "message": "只录当前 YouTube 标签页，不录麦克风。"
+  },
+  "recordSettings": {
+    "message": "录音设置"
+  },
+  "playOnRecord": {
+    "message": "开始录音时同步播放"
+  },
+  "playHelp": {
+    "message": "只播放当前暂停的视频，不会暂停正在播放的视频。"
+  },
+  "fileSettings": {
+    "message": "文件设置"
+  },
+  "format": {
+    "message": "音轨格式"
+  },
+  "auto": {
+    "message": "自动 · 优先 M4A"
+  },
+  "formatHelp": {
+    "message": "M4A 文件小；WAV 适合导入剪辑软件。"
+  },
+  "folder": {
+    "message": "下载子文件夹"
+  },
+  "folderHelp": {
+    "message": "在 Chrome 默认下载目录下。留空就直接存到下载目录。"
+  },
+  "folderError": {
+    "message": "请填相对目录名，例如「视频/音轨」，不要填绝对路径或上级目录。"
+  },
+  "saveAs": {
+    "message": "每次询问保存位置"
+  },
+  "saveAsHelp": {
+    "message": "打开后，每次可手动选位置或改文件名。"
+  },
+  "save": {
+    "message": "保存设置"
+  },
+  "reset": {
+    "message": "恢复默认"
+  },
+  "instructions": {
+    "message": "怎么录？"
+  },
+  "instructionText": {
+    "message": "在 YouTube 视频页点扩展图标打开侧边栏。设置从下一次录音开始生效。"
+  },
+  "loadSettingsFailed": {
+    "message": "读取设置失败，请重新打开侧边栏。"
+  },
+  "settingsSaved": {
+    "message": "已保存 · 下次录音生效"
+  },
+  "settingsSaveFailed": {
+    "message": "没能保存设置，请重试。"
+  },
+  "settingsReset": {
+    "message": "已恢复默认 · 下次录音生效"
+  },
+  "settingsResetFailed": {
+    "message": "没能恢复默认，请重试。"
+  },
+  "stateBlocked": {
+    "message": "等待视频页"
+  },
+  "stateIdle": {
+    "message": "就绪"
+  },
+  "stateStarting": {
+    "message": "正在准备…"
+  },
+  "stateRecording": {
+    "message": "录制中"
+  },
+  "stateSaving": {
+    "message": "正在保存…"
+  },
+  "stop": {
+    "message": "停止并保存"
+  },
+  "noActiveTab": {
+    "message": "没有检测到活动标签页。"
+  },
+  "stateError": {
+    "message": "无法读取录音状态，请重新打开侧边栏。"
+  },
+  "actionFailed": {
+    "message": "操作没完成，请再试一次。"
+  },
+  "otherTab": {
+    "message": "另一个标签页正在录音，回到那一页停止。"
+  },
+  "openVideo": {
+    "message": "打开 YouTube 视频，再点工具栏上的扩展图标。"
+  },
+  "saveSubmitted": {
+    "message": "已交给 Chrome 保存，可在下载记录里查看。"
+  },
+  "retryRecording": {
+    "message": "没录成，可以重试。"
+  },
+  "switchVideo": {
+    "message": "请先切到要录音的 YouTube 视频页。"
+  },
+  "badgeSaving": {
+    "message": "正在保存音轨"
+  },
+  "captureReason": {
+    "message": "用户开始录音后，仅录指定 YouTube 标签页的播放声。"
+  },
+  "pageChanged": {
+    "message": "视频页正在切换，请回到视频页后再试。"
+  },
+  "captureFailed": {
+    "message": "没能获取标签页音频。"
+  },
+  "badgeRecording": {
+    "message": "录制中：在侧边栏点停止并保存"
+  },
+  "playManually": {
+    "message": "录音已开始，若视频没有继续播放，请手动点播放。"
+  },
+  "nothingSaved": {
+    "message": "未保存音轨。"
+  },
+  "fullUnavailable": {
+    "message": "在播放列表之外打开普通 YouTube 视频，就能从头录到尾。"
+  },
+  "playerUnavailable": {
+    "message": "播放器还没准备好从头播放，请等视频加载后重试。"
+  },
+  "adPlaying": {
+    "message": "正在播放广告，请等正片开始后重试。"
+  },
+  "disableLoop": {
+    "message": "请关闭循环播放后重试。"
+  },
+  "playFailed": {
+    "message": "视频没能播放，没有保存录音。"
+  },
+  "wholeTooLong": {
+    "message": "视频超过所选格式的录制上限。试试 M4A，或只录一段。"
+  },
+  "fullActive": {
+    "message": "正在从头录制，视频播完自动保存。"
+  },
+  "historyEmpty": {
+    "message": "还没有录制记录，保存后会显示在这里。"
+  },
+  "historyHelp": {
+    "message": "本 Chrome 配置中，由这个扩展录制的最近记录。"
+  },
+  "historyError": {
+    "message": "无法读取录制历史。"
+  },
+  "sourceUrl": {
+    "message": "原始网址"
+  },
+  "downloadProgress": {
+    "message": "保存中…"
+  },
+  "downloadInterrupted": {
+    "message": "保存未完成"
+  },
+  "fileMissing": {
+    "message": "文件不可用"
+  },
+  "showFile": {
+    "message": "在文件夹中显示"
+  },
+  "audioNotSupported": {
+    "message": "当前录音格式不可用，请试试 WAV。"
+  },
+  "localeTag": {
+    "message": "zh-Hans"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "followChrome": {
+    "message": "跟随 Chrome"
+  },
+  "languageHelp": {
+    "message": "立即生效，仅更改此扩展的显示语言。"
+  },
+  "languageSaved": {
+    "message": "语言已更新。"
+  },
+  "languageError": {
+    "message": "未能保存语言，请重试。"
+  },
+  "blockAds": {
+    "message": "屏蔽 YouTube 广告"
+  },
+  "adsHelp": {
+    "message": "自动拦截广告请求并过滤播放器广告数据。漏过的视频广告会静音并尝试跳过。"
+  },
+  "adsError": {
+    "message": "请检查 YouTube 网站访问权限后重试。"
+  }
+}

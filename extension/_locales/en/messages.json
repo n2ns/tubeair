@@ -1,0 +1,245 @@
+{
+  "extName": {
+    "message": "YouTube Tab Audio"
+  },
+  "extDescription": {
+    "message": "Record the current YouTube tab to M4A or WAV without a microphone."
+  },
+  "openPanel": {
+    "message": "Open recording sidebar"
+  },
+  "hero": {
+    "message": "Tab audio recorder"
+  },
+  "settingsTab": {
+    "message": "Settings"
+  },
+  "historyTab": {
+    "message": "History"
+  },
+  "sections": {
+    "message": "Recorder sections"
+  },
+  "recordControls": {
+    "message": "Recording controls"
+  },
+  "checking": {
+    "message": "Checking video tab…"
+  },
+  "elapsed": {
+    "message": "Recording time"
+  },
+  "record": {
+    "message": "Start recording"
+  },
+  "recordFull": {
+    "message": "Record from start to finish"
+  },
+  "fullHelp": {
+    "message": "Restarts the current video and saves when it ends. Works on a regular YouTube video page, outside playlists."
+  },
+  "recordHelp": {
+    "message": "Records only this YouTube tab, not your microphone."
+  },
+  "recordSettings": {
+    "message": "Recording settings"
+  },
+  "playOnRecord": {
+    "message": "Resume playback when recording starts"
+  },
+  "playHelp": {
+    "message": "Resumes a paused video. Does not interrupt a video that is already playing."
+  },
+  "fileSettings": {
+    "message": "File settings"
+  },
+  "format": {
+    "message": "Audio format"
+  },
+  "auto": {
+    "message": "Auto · prefer M4A"
+  },
+  "formatHelp": {
+    "message": "M4A is smaller. WAV is useful for editing."
+  },
+  "folder": {
+    "message": "Download subfolder"
+  },
+  "folderHelp": {
+    "message": "Relative to the Chrome downloads folder. Leave blank to use the downloads folder directly."
+  },
+  "folderError": {
+    "message": "Enter a relative folder such as Videos/Audio, not an absolute or parent path."
+  },
+  "saveAs": {
+    "message": "Ask where to save each time"
+  },
+  "saveAsHelp": {
+    "message": "Choose a location or rename the file before saving."
+  },
+  "save": {
+    "message": "Save settings"
+  },
+  "reset": {
+    "message": "Restore defaults"
+  },
+  "instructions": {
+    "message": "How to record"
+  },
+  "instructionText": {
+    "message": "On a YouTube video, click the extension icon to open this sidebar. Settings apply to the next recording."
+  },
+  "loadSettingsFailed": {
+    "message": "Couldn't load settings. Reopen the sidebar."
+  },
+  "settingsSaved": {
+    "message": "Saved · applies to next recording"
+  },
+  "settingsSaveFailed": {
+    "message": "Couldn't save settings. Try again."
+  },
+  "settingsReset": {
+    "message": "Defaults restored · applies to next recording"
+  },
+  "settingsResetFailed": {
+    "message": "Couldn't restore defaults. Try again."
+  },
+  "stateBlocked": {
+    "message": "Waiting for a video tab"
+  },
+  "stateIdle": {
+    "message": "Ready"
+  },
+  "stateStarting": {
+    "message": "Getting ready…"
+  },
+  "stateRecording": {
+    "message": "Recording"
+  },
+  "stateSaving": {
+    "message": "Saving…"
+  },
+  "stop": {
+    "message": "Stop and save"
+  },
+  "noActiveTab": {
+    "message": "No active tab found."
+  },
+  "stateError": {
+    "message": "Couldn't read recording status. Reopen the sidebar."
+  },
+  "actionFailed": {
+    "message": "Couldn't finish that action. Try again."
+  },
+  "otherTab": {
+    "message": "Another tab is recording. Go back to that tab to stop it."
+  },
+  "openVideo": {
+    "message": "Open a YouTube video, then click the extension icon in the toolbar."
+  },
+  "saveSubmitted": {
+    "message": "Sent to Chrome. Check Downloads for the file."
+  },
+  "retryRecording": {
+    "message": "Couldn't record. Try again."
+  },
+  "switchVideo": {
+    "message": "Switch to the YouTube video you want to record."
+  },
+  "badgeSaving": {
+    "message": "Saving audio"
+  },
+  "captureReason": {
+    "message": "Record audio from the selected YouTube tab after the user starts recording."
+  },
+  "pageChanged": {
+    "message": "The video tab is changing. Return to the video and try again."
+  },
+  "captureFailed": {
+    "message": "Couldn't capture tab audio."
+  },
+  "badgeRecording": {
+    "message": "Recording · Stop and save in the sidebar"
+  },
+  "playManually": {
+    "message": "Recording started. Press Play on the video if it did not resume."
+  },
+  "nothingSaved": {
+    "message": "No audio was saved."
+  },
+  "fullUnavailable": {
+    "message": "Open a regular YouTube video outside a playlist to record it from start to finish."
+  },
+  "playerUnavailable": {
+    "message": "The player isn't ready at the beginning. Wait for the video and try again."
+  },
+  "adPlaying": {
+    "message": "An ad is playing. Try again when the video starts."
+  },
+  "disableLoop": {
+    "message": "Turn off looping, then try again."
+  },
+  "playFailed": {
+    "message": "The video did not start. No recording was saved."
+  },
+  "wholeTooLong": {
+    "message": "This video exceeds the recording limit for the selected format. Try M4A or record a clip."
+  },
+  "fullActive": {
+    "message": "Recording from the beginning. Saves automatically when the video ends."
+  },
+  "historyEmpty": {
+    "message": "No recordings yet. Saved recordings will appear here."
+  },
+  "historyHelp": {
+    "message": "Recent recordings made with this extension on this Chrome profile."
+  },
+  "historyError": {
+    "message": "Couldn't load recording history."
+  },
+  "sourceUrl": {
+    "message": "Original URL"
+  },
+  "downloadProgress": {
+    "message": "Saving…"
+  },
+  "downloadInterrupted": {
+    "message": "Download interrupted"
+  },
+  "fileMissing": {
+    "message": "File unavailable"
+  },
+  "showFile": {
+    "message": "Show in folder"
+  },
+  "audioNotSupported": {
+    "message": "The selected audio format isn't available. Try WAV."
+  },
+  "localeTag": {
+    "message": "en"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "followChrome": {
+    "message": "Follow Chrome"
+  },
+  "languageHelp": {
+    "message": "Applies immediately, only to this extension."
+  },
+  "languageSaved": {
+    "message": "Language updated."
+  },
+  "languageError": {
+    "message": "Could not save the language. Try again."
+  },
+  "blockAds": {
+    "message": "Block YouTube ads"
+  },
+  "adsHelp": {
+    "message": "Filter ad requests and player data automatically. Mute remaining video ads and try to skip them."
+  },
+  "adsError": {
+    "message": "Check YouTube site access and try again."
+  }
+}

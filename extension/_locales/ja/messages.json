@@ -1,0 +1,245 @@
+{
+  "extName": {
+    "message": "YouTube タブ録音"
+  },
+  "extDescription": {
+    "message": "現在の YouTube タブの音声を M4A または WAV で録音します。マイクは使用しません。"
+  },
+  "openPanel": {
+    "message": "録音サイドパネルを開く"
+  },
+  "hero": {
+    "message": "タブ録音"
+  },
+  "settingsTab": {
+    "message": "設定"
+  },
+  "historyTab": {
+    "message": "録音履歴"
+  },
+  "sections": {
+    "message": "録音パネルの切り替え"
+  },
+  "recordControls": {
+    "message": "録音コントロール"
+  },
+  "checking": {
+    "message": "動画タブを確認中…"
+  },
+  "elapsed": {
+    "message": "録音時間"
+  },
+  "record": {
+    "message": "録音を開始"
+  },
+  "recordFull": {
+    "message": "最初から最後まで録音"
+  },
+  "fullHelp": {
+    "message": "現在の動画を最初から再生し、終了時に自動保存します。再生リスト以外の通常の YouTube 動画に対応します。"
+  },
+  "recordHelp": {
+    "message": "この YouTube タブの音声のみ録音します。マイクは使用しません。"
+  },
+  "recordSettings": {
+    "message": "録音設定"
+  },
+  "playOnRecord": {
+    "message": "録音開始時に再生を再開"
+  },
+  "playHelp": {
+    "message": "一時停止中の動画を再開します。再生中の動画はそのままです。"
+  },
+  "fileSettings": {
+    "message": "ファイル設定"
+  },
+  "format": {
+    "message": "音声形式"
+  },
+  "auto": {
+    "message": "自動 · M4A を優先"
+  },
+  "formatHelp": {
+    "message": "M4A はファイルが小さく、WAV は編集に適しています。"
+  },
+  "folder": {
+    "message": "ダウンロード先のサブフォルダ"
+  },
+  "folderHelp": {
+    "message": "Chrome のダウンロード先を基準とします。空欄の場合はそこに直接保存します。"
+  },
+  "folderError": {
+    "message": "「動画/音声」などの相対フォルダを指定してください。絶対パスや上位フォルダは指定できません。"
+  },
+  "saveAs": {
+    "message": "保存先を毎回確認する"
+  },
+  "saveAsHelp": {
+    "message": "保存する前に場所やファイル名を選べます。"
+  },
+  "save": {
+    "message": "設定を保存"
+  },
+  "reset": {
+    "message": "初期設定に戻す"
+  },
+  "instructions": {
+    "message": "録音方法"
+  },
+  "instructionText": {
+    "message": "YouTube の動画ページで拡張機能のアイコンを押すと、このパネルが開きます。設定は次の録音から適用されます。"
+  },
+  "loadSettingsFailed": {
+    "message": "設定を読み込めませんでした。サイドパネルを開き直してください。"
+  },
+  "settingsSaved": {
+    "message": "保存しました · 次回の録音から適用"
+  },
+  "settingsSaveFailed": {
+    "message": "設定を保存できませんでした。もう一度お試しください。"
+  },
+  "settingsReset": {
+    "message": "初期設定に戻しました · 次回の録音から適用"
+  },
+  "settingsResetFailed": {
+    "message": "初期設定に戻せませんでした。もう一度お試しください。"
+  },
+  "stateBlocked": {
+    "message": "動画タブを待機中"
+  },
+  "stateIdle": {
+    "message": "準備完了"
+  },
+  "stateStarting": {
+    "message": "準備中…"
+  },
+  "stateRecording": {
+    "message": "録音中"
+  },
+  "stateSaving": {
+    "message": "保存中…"
+  },
+  "stop": {
+    "message": "停止して保存"
+  },
+  "noActiveTab": {
+    "message": "アクティブなタブが見つかりません。"
+  },
+  "stateError": {
+    "message": "録音状態を確認できません。サイドパネルを開き直してください。"
+  },
+  "actionFailed": {
+    "message": "操作を完了できませんでした。もう一度お試しください。"
+  },
+  "otherTab": {
+    "message": "別のタブで録音中です。そのタブに戻って停止してください。"
+  },
+  "openVideo": {
+    "message": "YouTube 動画を開き、ツールバーの拡張機能アイコンを押してください。"
+  },
+  "saveSubmitted": {
+    "message": "Chrome に保存を依頼しました。ダウンロードをご確認ください。"
+  },
+  "retryRecording": {
+    "message": "録音できませんでした。もう一度お試しください。"
+  },
+  "switchVideo": {
+    "message": "録音したい YouTube 動画のタブに切り替えてください。"
+  },
+  "badgeSaving": {
+    "message": "音声を保存中"
+  },
+  "captureReason": {
+    "message": "ユーザーが録音を開始したときに、選択された YouTube タブの音声だけを録音します。"
+  },
+  "pageChanged": {
+    "message": "動画の切り替え中です。動画に戻ってからもう一度お試しください。"
+  },
+  "captureFailed": {
+    "message": "タブの音声を取得できませんでした。"
+  },
+  "badgeRecording": {
+    "message": "録音中 · サイドパネルで停止して保存できます"
+  },
+  "playManually": {
+    "message": "録音を開始しました。動画が再開しない場合は、動画の再生ボタンを押してください。"
+  },
+  "nothingSaved": {
+    "message": "音声は保存されませんでした。"
+  },
+  "fullUnavailable": {
+    "message": "最初から最後まで録音するには、再生リスト以外の通常の YouTube 動画を開いてください。"
+  },
+  "playerUnavailable": {
+    "message": "動画の先頭から再生できません。読み込みを待ってから再試行してください。"
+  },
+  "adPlaying": {
+    "message": "広告を再生中です。本編の開始後に再試行してください。"
+  },
+  "disableLoop": {
+    "message": "ループ再生をオフにしてから再試行してください。"
+  },
+  "playFailed": {
+    "message": "動画が再生されなかったため、録音は保存されませんでした。"
+  },
+  "wholeTooLong": {
+    "message": "選択した形式の録音上限を超えています。M4A に変更するか一部のみ録音してください。"
+  },
+  "fullActive": {
+    "message": "先頭から録音中です。動画終了時に自動保存します。"
+  },
+  "historyEmpty": {
+    "message": "録音履歴はまだありません。保存した録音がここに表示されます。"
+  },
+  "historyHelp": {
+    "message": "この Chrome プロフィールで、この拡張機能を使って録音した最近の履歴です。"
+  },
+  "historyError": {
+    "message": "録音履歴を読み込めませんでした。"
+  },
+  "sourceUrl": {
+    "message": "元の URL"
+  },
+  "downloadProgress": {
+    "message": "保存中…"
+  },
+  "downloadInterrupted": {
+    "message": "保存が中断されました"
+  },
+  "fileMissing": {
+    "message": "ファイルが見つかりません"
+  },
+  "showFile": {
+    "message": "フォルダに表示"
+  },
+  "audioNotSupported": {
+    "message": "選択した音声形式は使用できません。WAV をお試しください。"
+  },
+  "localeTag": {
+    "message": "ja"
+  },
+  "language": {
+    "message": "表示言語"
+  },
+  "followChrome": {
+    "message": "Chrome に合わせる"
+  },
+  "languageHelp": {
+    "message": "すぐに反映されます。この拡張機能の表示言語のみ変わります。"
+  },
+  "languageSaved": {
+    "message": "表示言語を変更しました。"
+  },
+  "languageError": {
+    "message": "言語を保存できませんでした。もう一度お試しください。"
+  },
+  "blockAds": {
+    "message": "YouTube の広告をブロック"
+  },
+  "adsHelp": {
+    "message": "広告リクエストとプレーヤーの広告データを自動で除外します。残った動画広告は消音し、スキップを試みます。"
+  },
+  "adsError": {
+    "message": "YouTube へのアクセス権を確認して、もう一度お試しください。"
+  }
+}

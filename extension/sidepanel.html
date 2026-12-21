@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="extName">YouTube Tab Audio</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <img src="icons/icon-48.png" width="44" height="44" alt="">
+      <div>
+        <p data-i18n="extName" class="eyebrow">YouTube Tab Audio</p>
+        <h1 data-i18n="hero">Tab audio recorder</h1>
+      </div>
+    </header>
+    <section class="record-card" data-label="recordControls" aria-label="Recording controls">
+      <div class="record-top">
+        <div class="record-indicator" id="record-indicator" data-state="idle"><span></span><span data-i18n="checking" id="record-state">Checking video tab…</span></div>
+        <span id="elapsed" data-label="elapsed" aria-label="Recording time">00:00</span>
+      </div>
+      <button type="button" id="record" disabled><span class="record-dot" aria-hidden="true"></span><span data-i18n="record" id="record-label">Start recording</span></button>
+      <button type="button" id="full-record" class="secondary" data-i18n="recordFull" aria-describedby="full-help" disabled>Record from start to finish</button>
+      <p data-i18n="recordHelp" id="record-help" aria-live="polite">Records only this YouTube tab, not your microphone.</p>
+    </section>
+    <div class="tabs" role="tablist" data-label="sections">
+      <button type="button" id="settings-tab" role="tab" aria-selected="true" aria-controls="settings-pane" data-i18n="settingsTab">Settings</button>
+      <button type="button" id="history-tab" role="tab" aria-selected="false" aria-controls="history-pane" tabindex="-1" data-i18n="historyTab">History</button>
+    </div>
+    <div id="settings-pane" role="tabpanel" aria-labelledby="settings-tab">
+      <section class="card language-card" data-label="language">
+        <div class="field">
+          <label for="ui-language" data-i18n="language">Language</label>
+          <select id="ui-language" aria-describedby="language-help" disabled>
+            <option value="auto" data-i18n="followChrome">Follow Chrome</option>
+            <option value="en" lang="en">English</option>
+            <option value="zh_CN" lang="zh-Hans">简体中文</option>
+            <option value="zh_TW" lang="zh-Hant">繁體中文</option>
+            <option value="ja" lang="ja">日本語</option>
+          </select>
+          <p class="helper" id="language-help" data-i18n="languageHelp">Applies immediately, only to this extension.</p>
+          <p id="language-status" class="helper" role="status" hidden></p>
+        </div>
+      </section>
+      <section class="card language-card" data-label="blockAds">
+        <label class="toggle-row" for="block-ads">
+          <span>
+            <span class="toggle-title" data-i18n="blockAds">Block YouTube ads</span>
+            <span class="helper" id="ads-help" data-i18n="adsHelp">Filter ad requests and player data automatically. Mute remaining video ads and try to skip them.</span>
+          </span>
+          <input id="block-ads" class="switch" type="checkbox" role="switch" aria-describedby="ads-help" disabled>
+        </label>
+        <p id="ads-error" class="field-error" role="alert" data-i18n="adsError" hidden>Check YouTube site access and try again.</p>
+      </section>
+    <form id="settings">
+      <h2 data-i18n="recordSettings">Recording settings</h2>
+      <p class="helper" id="full-help" data-i18n="fullHelp">Restarts the current video and saves when it ends. Works on a regular YouTube video page, outside playlists.</p>
+      <section class="card" data-label="recordSettings" aria-label="Recording settings">
+        <label class="toggle-row" for="play-on-record">
+          <span>
+            <span data-i18n="playOnRecord" class="toggle-title">Resume playback when recording starts</span>
+            <span data-i18n="playHelp" class="helper" id="play-on-record-help">Resumes a paused video. Does not interrupt a video that is already playing.</span>
+          </span>
+          <input id="play-on-record" class="switch" type="checkbox" role="switch" aria-describedby="play-on-record-help" disabled>
+        </label>
+      </section>
+      <h2 data-i18n="fileSettings">File settings</h2>
+      <section class="card" data-label="fileSettings" aria-label="File settings">
+        <div class="field">
+          <label data-i18n="format" for="format">Audio format</label>
+          <select id="format" aria-describedby="format-help" disabled>
+            <option data-i18n="auto" value="auto">Auto · prefer M4A</option>
+            <option value="m4a">M4A · AAC</option>
+            <option value="wav">WAV · 48 kHz PCM</option>
+          </select>
+          <p data-i18n="formatHelp" class="helper" id="format-help">M4A is smaller. WAV is useful for editing.</p>
+        </div>
+        <div class="field divide">
+          <label data-i18n="folder" for="folder">Download subfolder</label>
+          <input id="folder" type="text" maxlength="120" placeholder="YouTube Audio" spellcheck="false" autocomplete="off" aria-describedby="folder-help folder-error" disabled>
+          <p data-i18n="folderHelp" class="helper" id="folder-help">Relative to the Chrome downloads folder. Leave blank to use the downloads folder directly.</p>
+          <p data-i18n="folderError" class="field-error" id="folder-error" hidden>Enter a relative folder such as Videos/Audio, not an absolute or parent path.</p>
+        </div>
+        <label class="toggle-row divide" for="save-as">
+          <span>
+            <span data-i18n="saveAs" class="toggle-title">Ask where to save each time</span>
+            <span data-i18n="saveAsHelp" class="helper">Choose a location or rename the file before saving.</span>
+          </span>
+          <input id="save-as" class="switch" type="checkbox" role="switch" disabled>
+        </label>
+      </section>
+      <div class="actions">
+        <button data-i18n="save" type="submit" id="save" disabled>Save settings</button>
+        <button data-i18n="reset" type="button" id="reset" class="secondary" disabled>Restore defaults</button>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+    <aside class="tip" data-label="instructions" aria-label="How to record">
+      <span class="pulse" aria-hidden="true"></span>
+      <div><strong data-i18n="instructions">How to record</strong><p data-i18n="instructionText">On a YouTube video, click the extension icon to open this sidebar. Settings apply to the next recording.</p></div>
+    </aside>
+    </div>
+    <section id="history-pane" role="tabpanel" aria-labelledby="history-tab" hidden>
+      <p class="helper" data-i18n="historyHelp">Recent recordings made with this extension on this Chrome profile.</p>
+      <p id="history-status" role="status"></p>
+      <ul id="history-list"></ul>
+    </section>
+  </main>
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

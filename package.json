@@ -1,0 +1,10 @@
+{
+  "name": "youtube-tab-audio",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check extension/ad-filter.js && node --check extension/ad-settings.mjs && node --check extension/ad-block.js && node --check extension/background.js && node --check extension/offscreen.js && node --check extension/shared.mjs && node --check extension/formats.mjs && node --check extension/settings.mjs && node --check extension/sidepanel.js"
+  }
+}
