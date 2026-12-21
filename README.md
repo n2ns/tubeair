@@ -1,59 +1,126 @@
 # TubeAir
 
-TubeAir 是适用于 Chrome 116+ 的 Manifest V3 扩展（0.9.0），支持 YouTube 标签页录音和可选的广告屏蔽。录音只采集当前标签页的播放声音，不使用麦克风，不上传录音。
+[![最新版本](https://img.shields.io/github/v/release/n2ns/tubeair)](https://github.com/n2ns/tubeair/releases/latest)
+[![GitHub Actions 发布状态](https://github.com/n2ns/tubeair/actions/workflows/release.yml/badge.svg)](https://github.com/n2ns/tubeair/actions/workflows/release.yml)
 
-## 用法
+**[下载最新版](https://github.com/n2ns/tubeair/releases/latest)** · [直接下载 TubeAir v0.9.0 ZIP](https://github.com/n2ns/tubeair/releases/download/v0.9.0/TubeAir-v0.9.0.zip) · [安装说明](#安装与更新) · [使用方法](#使用方法)
 
-1. 在 Chrome 的扩展程序页启用开发者模式，用「加载已解压的扩展程序」选择本项目的 `extension` 文件夹。旧版已经加载过的，点「重新加载」。
-2. 打开一个有权录制并使用音频的 YouTube 视频，先让它播放。
-3. **左键点青色声波图标打开侧边栏**，左键本身不会开始录音。点面板顶部「开始录音」，可以看到状态和已录时长。
-4. 点「停止并保存」后，到 Chrome 下载列表查看。换离或关掉被录制的页面，已有录音会停止并保存。
-5. 如果在新标签页看视频，而侧边栏还保持开启，先在新的视频页点扩展图标，让 Chrome 只把权限给这个标签页。快捷键 Option + Shift + Y（默认建议）同样只打开侧边栏。
+TubeAir 是一款适用于 **Chrome 116+** 的 YouTube 扩展。你可以在侧边栏录制视频中的一段声音，或从头录到结尾。广告屏蔽可单独开启，无需录音。
 
-## 文件设置
+## 主要功能
 
-- **自动**：优先 M4A（AAC），浏览器不支持 AAC 时自动转 48 kHz / 16-bit WAV。
-- **M4A**、**WAV**：也可以明确指定其中一种。M4A 最长 20 分钟；为控制转换时的内存，WAV 最长 5 分钟。
-- **下载子文件夹**：如「短视频/音轨」，以 Chrome 默认下载目录为起点。留空直接存到下载目录。
-- **每次询问保存位置**：开启后由 Chrome 弹窗，可以手动改存放目录或文件名。
-- 点「保存设置」后，下次录音生效；当前录音保留开始时的设置。
+| 功能 | 用法 |
+| --- | --- |
+| 片段录音 | 手动开始和停止，可选在录音开始时同步播放暂停的视频。 |
+| 录完整首 | 从头播放当前视频，播放结束后自动保存。 |
+| 音频导出 | 选择 M4A 或 WAV，指定下载子目录，或每次保存时选择位置。 |
+| 广告屏蔽 | 拦截部分广告请求，过滤播放器中的广告数据，隐藏常见页面广告位。 |
+| 录制历史 | 查看最近 50 次保存记录，跳回原视频或在文件夹中查看录音。 |
+| 界面语言 | 跟随 Chrome，或手动选择简体中文、繁體中文、English、日本語。 |
 
-## 验证
+TubeAir 只录制所选标签页的播放声，不使用麦克风。录音由 Chrome 保存到本机，录制历史保存在当前 Chrome 配置中，扩展不会上传录音或历史。
 
-在项目根目录运行 `npm run check && npm test`，不依赖 npm 第三方包。独立 Chrome 159 的浏览器测试模拟点击扩展图标，从真正的侧边栏按开始/停止，检查图标未自动开录、按钮同尺寸、设置重开仍有效、音频成功保存并解码、跨站时自动停止。
+## 安装与更新
 
-如需复跑浏览器测试：在独立的测试工具目录装 `puppeteer-core@25.12.0`，以 `TEST_TOOLS` 指向该目录、`CHROME_FOR_TESTING` 指向通过系统校验的测试浏览器二进制，再从项目根目录用 `HEADED=1 node tools/chrome-e2e.mjs` 执行。默认使用本地合成测试音；额外设置 `YT_LIVE=1` 才打开公开 YouTube 页面做短测。可用 `YT_FORMAT`、`YT_FOLDER` 指定测试格式与下载子目录。
+1. 打开 [最新发布页](https://github.com/n2ns/tubeair/releases/latest)，在 **Assets** 中下载以 `TubeAir-v` 开头的 ZIP 安装包。请跳过 GitHub 自动生成的 `Source code` 压缩包。
+2. 将 ZIP 解压到准备长期保留的文件夹。打开该文件夹应能直接看到 `manifest.json`。
+3. 在 Chrome 地址栏输入 `chrome://extensions/`，打开右上角的「开发者模式」。
+4. 点击「加载已解压的扩展程序」，选择上一步包含 `manifest.json` 的文件夹。
+5. 刷新已打开的 YouTube 页面。可在 Chrome 的扩展程序菜单中固定 TubeAir，方便从工具栏打开。
 
-### 开始录音时同步播放（0.5.0）
+**更新已安装的版本**时，先停止并保存录音。用新安装包的内容替换原安装目录中的文件，在 `chrome://extensions/` 找到 TubeAir，点击「重新加载」，再刷新 YouTube 页面。
 
-在侧边栏「录音设置」开启「开始录音时同步播放」，再保存设置。默认关闭；开启后，点「开始录音」会先启动录音，再尝试播放当前暂停的视频。正在播放的视频不暂停，也不会跳回开头。如果播放器没能启动，侧边栏会提醒手动点播放，录音仍会继续。
+如果你克隆了本仓库，安装时直接选择仓库下的 [extension](./extension) 目录。
 
-### 整首录制、多语言和录制历史（0.6.0）
+## 使用方法
 
-- 从 Chrome 工具栏点击扩展图标后，在侧栏点「录完整首」。这是从头播放，一个播放到结尾就自动保存的模式，普通「开始录音」仍可手动录任意片段。整首模式支持不在播放列表中的普通 YouTube 视频，不适用于直播、循环播放或 Shorts；暂时暂停或缓冲不会触发保存。
-- 设置与历史界面随 Chrome 界面语言切换：英语（默认）、简体中文、繁体中文、日语。
-- 「录制历史」显示本版本开始记录的最近 50 次保存，含标题、格式、日期和原视频网址。可以跳回视频或在文件夹中查看文件。历史只存于本 Chrome 配置，不上传，不倒查旧下载。
+### 录制片段
 
-### 手动选择界面语言（0.7.0）
+1. 打开有权录制和使用其音频的 YouTube 视频，播放到想录制的位置。
+2. 点击工具栏的青色声波图标打开侧边栏。也可使用默认快捷键 `Alt + Shift + Y`，macOS 下为 `Option + Shift + Y`。打开侧边栏不会自动开始录音。
+3. 点击「开始录音」，在侧边栏查看状态和已录时长。
+4. 点击「停止并保存」，到 Chrome 下载记录或 TubeAir 的「录制历史」中查看文件。
 
-侧栏「设置 → 语言」可以选跟随 Chrome、English、简体中文、繁體中文或日本語。选择后立即生效并记住，不需要点「保存设置」，也不会改 Chrome 或网页语言。录音设置和历史不受影响。
+如需从暂停位置开始，在「设置 → 录音设置」开启「开始录音时同步播放」并保存。下次点击「开始录音」时，TubeAir 会先启动录音，再尝试播放视频。若播放未启动，请手动点击播放。
 
-### 屏蔽 YouTube 广告（0.9.0）
+### 录完整首
 
-在侧栏「设置」打开「屏蔽 YouTube 广告」，首次按 Chrome 提示允许访问 YouTube。默认关闭，开启后自动生效，无需逐个视频操作，也无需开始录音。覆盖 youtube.com、www.youtube.com、m.youtube.com 和 music.youtube.com 的顶层页面。更新扩展后请重新加载扩展并刷新已有的 YouTube 页面。切换开关时，已经被播放器读取或过滤的数据要到下次加载视频时才会更新。
+在普通 YouTube 视频页点击「录完整首」。视频会回到开头，播放结束后自动保存。临时暂停或缓冲不会触发保存。
 
-- **请求拦截**使用 Chrome 的 declarativeNetRequestWithHostAccess，仅限已授权的 YouTube 站点。开启后动态阻止匹配 /pagead/、/get_midroll_info 和 /youtubei/v1/player/ad_break 的指定类型请求。不会阻断普通播放器接口或共享的媒体域名。
-- **播放前过滤**在网页主环境中处理初始播放器数据、站内换片的 JSON 解析结果和播放器接口的 JSON 响应，移除已识别的 adPlacements、playerAds 和 adSlots 数组。此时响应可能已下载。关闭后恢复本扩展安装的解析函数、注销脚本、删除请求规则并移除可选站点权限。
-- **漏网处理**隐藏常见页面广告位。视频广告出现后遮画面、静音并尝试点击跳过。一次点击未奏效时，对仍在播放的同一条短广告尝试 8 倍速，随后恢复。切回正片的短时间内如果发生意外暂停，满足条件时仅尝试续播一次。检测到键盘或指针操作后不自动续播。
+此模式不支持播放列表、直播、循环播放或 Shorts。整首录制也受下方的时长限制，请为录音启动和结束预留几秒。
 
-广告位和接口会变化，第三方广告请求、与正片合并的广告及口播可能无法过滤。兜底时可能出现等待或录音静音段。若播放异常，请关闭开关并刷新页面。
+### 设置格式与保存位置
 
-用上述独立 Chrome 测试环境运行 `HEADED=1 YT_AD_TEST=1 node tools/chrome-e2e.mjs`，在提示时允许 YouTube 访问权限。测试使用本地模拟页面，检查广告位、延迟出现的跳过按钮、原有静音状态、页面重载和关闭开关时的恢复。
+| 音轨格式 | 单次最长录音 | 适用场景 |
+| --- | --- | --- |
+| 自动（默认） | 取决于实际格式 | 优先 M4A，浏览器不支持时改用 WAV |
+| M4A（AAC） | 20 分钟 | 文件较小，适合日常保存 |
+| WAV（48 kHz、16 位） | 5 分钟 | 适合导入音频剪辑软件 |
 
-## 安装发布版
+「下载子文件夹」以 Chrome 默认下载目录为起点，可填写 `短视频/音轨`，留空则直接保存到下载目录。开启「每次询问保存位置」可在保存时更改文件名或位置。
 
-从 [GitHub Releases](https://github.com/n2ns/tubeair/releases/latest) 下载 `TubeAir-v版本号.zip` 并解压。在 Chrome 的扩展程序页开启开发者模式，点击「加载已解压的扩展程序」，选中直接包含 `manifest.json` 的目录。
+点击「保存设置」后，录音和文件设置从下一次录音开始生效。界面语言与广告屏蔽开关会单独保存。
 
-## 发布新版本
+### 开启广告屏蔽
 
-保持 `package.json` 和 `extension/manifest.json` 的版本号一致。提交并推送代码后，推送对应的 `v主版本.次版本.修订号` 标签。GitHub Actions 会核对版本、运行检查及测试，将该提交中 `extension/` 下的文件打包，按提交记录生成更新日志，并发布到 GitHub Releases。工作流不会提交到 Chrome 应用商店。
+广告屏蔽默认关闭。在侧边栏「设置」中开启「屏蔽 YouTube 广告」，按 Chrome 提示允许访问 YouTube。开启后即使关闭侧边栏也会自动运行。已加载的视频可能需要刷新才能应用新设置。
+
+授权范围包括 `youtube.com`、`www.youtube.com`、`m.youtube.com` 和 `music.youtube.com` 的顶层页面。关闭开关会移除请求规则、注销过滤脚本并撤销可选站点权限。
+
+**效果与限制**　如果视频广告仍然出现，TubeAir 会尝试遮住画面、静音并点击跳过。部分广告仍需等待，录音中可能留下静音段。与正片合并的广告、创作者口播和网页改版后的新广告形式可能无法过滤。
+
+<details>
+<summary>广告过滤原理与测试证据</summary>
+
+- [请求规则](./extension/ad-settings.mjs)使用 Chrome 的 `declarativeNetRequestWithHostAccess`，在已授权的 YouTube 站点拦截指定类型的 `/pagead/`、`/get_midroll_info` 和 `/youtubei/v1/player/ad_break` 请求。
+- [播放前过滤](./extension/ad-filter.js)处理初始页面及站内换片时的播放器数据，移除已识别的 `adPlacements`、`playerAds` 和 `adSlots` 数组。这些数据可能已经下载。
+- [播放中处理](./extension/ad-block.js)在跳过按钮无效、同一条短广告仍在播放时尝试以 8 倍速播放广告，随后恢复原倍速。切回正片后若发生意外暂停，满足条件时最多尝试续播一次。
+
+[实测报告](./reports/youtube-ad-test.md) 和 [脱敏采样记录](./reports/youtube-ad-evidence.json) 分别记录了真实播放、站内换片、中插广告安排和主动网络探测。测试请求被拦截不代表每个广告位都会实际投放广告。
+
+</details>
+
+## 常见问题
+
+**侧边栏已经打开，为什么新标签页无法开始录音？**
+
+切到要录制的 YouTube 视频页，再点一次工具栏上的 TubeAir 图标，授予该标签页录音所需的访问权限。
+
+**录音过程中关闭视频页会怎样？**
+
+关闭被录制的标签页或在该页离开当前视频时，TubeAir 会停止录音并尝试保存已有内容。建议先点「停止并保存」，确认下载完成后再关页。
+
+**打开广告屏蔽后播放异常怎么办？**
+
+关闭「屏蔽 YouTube 广告」并刷新视频页。录音功能可以独立使用。
+
+## 开发与发布
+
+使用 Node.js 24 运行与发布工作流相同的检查和单元测试，无需安装第三方 npm 依赖。
+
+```sh
+npm run check
+npm test
+```
+
+<details>
+<summary>可选的 Chrome 端到端测试</summary>
+
+在独立的测试工具目录安装 `puppeteer-core@25.12.0`。将 `TEST_TOOLS` 设为该目录，`CHROME_FOR_TESTING` 设为测试浏览器可执行文件的路径，再从仓库根目录运行以下命令。
+
+```sh
+# 用本地合成音验证侧边栏、录音、保存与解码
+HEADED=1 node tools/chrome-e2e.mjs
+
+# 用模拟页面验证广告屏蔽开关，按提示允许访问 YouTube
+HEADED=1 YT_AD_TEST=1 node tools/chrome-e2e.mjs
+
+# 打开公开 YouTube 视频做短时录音测试
+HEADED=1 YT_LIVE=1 node tools/chrome-e2e.mjs
+```
+
+可用 `YT_FORMAT`、`YT_FOLDER` 指定测试格式和下载子目录。
+
+</details>
+
+发布前确保 [package.json](./package.json) 与 [manifest.json](./extension/manifest.json) 的版本一致。提交并推送代码后，推送对应的 `v主版本.次版本.修订号` 标签。[发布工作流](./.github/workflows/release.yml) 会核对版本、执行检查和测试、打包扩展，并生成更新日志和 GitHub Release。该工作流不会上传到 Chrome 应用商店。
