@@ -1,15 +1,15 @@
 {
   "extName": {
-    "message": "YouTube タブ録音"
+    "message": "TubeAir"
   },
   "extDescription": {
-    "message": "現在の YouTube タブの音声を M4A または WAV で録音します。マイクは使用しません。"
+    "message": "YouTube タブの音声をマイクなしで M4A または WAV に録音できます。YouTube 広告のブロックも選べます。"
   },
   "openPanel": {
-    "message": "録音サイドパネルを開く"
+    "message": "TubeAir を開く"
   },
   "hero": {
-    "message": "タブ録音"
+    "message": "YouTube 録音と広告ブロック"
   },
   "settingsTab": {
     "message": "設定"

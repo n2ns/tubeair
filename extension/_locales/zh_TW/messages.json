@@ -1,15 +1,15 @@
 {
   "extName": {
-    "message": "YouTube 分頁錄音"
+    "message": "TubeAir"
   },
   "extDescription": {
-    "message": "只錄目前 YouTube 分頁，儲存為 M4A 或 WAV，不錄麥克風。"
+    "message": "錄製 YouTube 分頁音訊，儲存為 M4A 或 WAV，無需麥克風。可選擇封鎖 YouTube 廣告。"
   },
   "openPanel": {
-    "message": "開啟錄音側欄"
+    "message": "開啟 TubeAir"
   },
   "hero": {
-    "message": "分頁錄音"
+    "message": "YouTube 錄音與廣告封鎖"
   },
   "settingsTab": {
     "message": "設定"

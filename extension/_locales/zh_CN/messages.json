@@ -1,15 +1,15 @@
 {
   "extName": {
-    "message": "YouTube 标签页录音"
+    "message": "TubeAir"
   },
   "extDescription": {
-    "message": "只录当前 YouTube 标签页，保存为 M4A 或 WAV，不录麦克风。"
+    "message": "录制 YouTube 标签页音频，保存为 M4A 或 WAV，无需麦克风。可选开启 YouTube 广告屏蔽。"
   },
   "openPanel": {
-    "message": "打开录音侧边栏"
+    "message": "打开 TubeAir"
   },
   "hero": {
-    "message": "标签页录音"
+    "message": "YouTube 录音与广告屏蔽"
   },
   "settingsTab": {
     "message": "设置"

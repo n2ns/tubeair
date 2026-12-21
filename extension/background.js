@@ -25,7 +25,7 @@ function recordHistory(message,id) {
 
 function serial(work) {
   const op = queue.then(work);
-  queue = op.catch(error => console.warn('[Tab audio]', error.message));
+  queue = op.catch(error => console.warn('[TubeAir]', error.message));
   return op;
 }
 
@@ -56,7 +56,7 @@ async function setBadge(tabId, text, title, color) {
 function openSettings(tab) {
   if (Number.isInteger(tab?.windowId)) {
     void chrome.sidePanel.open({windowId:tab.windowId})
-      .catch(error=>console.warn('[Tab audio panel]', error.message));
+      .catch(error=>console.warn('[TubeAir panel]', error.message));
   }
 }
 

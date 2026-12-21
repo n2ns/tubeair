@@ -23,9 +23,11 @@ test('all UI message keys exist in English, Simplified and Traditional Chinese, 
   const used=new Set(ui.join('\n').matchAll(/(?:data-(?:i18n|label)="|\bt\(')([A-Za-z0-9_]+)/g).map(m=>m[1]));
   const manifest=JSON.parse(await read('manifest.json'));
   assert.equal(manifest.default_locale,'en');
+  assert.equal(manifest.name,'__MSG_extName__');
   const l=await Promise.all(['en','zh_CN','zh_TW','ja'].map(lang=>read('_locales/'+lang+'/messages.json').then(JSON.parse)));
   for(const [i,locale] of l.entries()){
     const key=['en','zh_CN','zh_TW','ja'][i];
+    assert.equal(locale.extName.message,'TubeAir');
     assert.deepEqual(catalog[key],Object.fromEntries(Object.entries(locale).map(([k,v])=>[k,v.message])));
     assert.deepEqual(Object.keys(locale),Object.keys(l[0]));
     for(const key of used)assert.ok(locale[key]?.message,key);

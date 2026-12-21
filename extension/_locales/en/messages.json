@@ -1,15 +1,15 @@
 {
   "extName": {
-    "message": "YouTube Tab Audio"
+    "message": "TubeAir"
   },
   "extDescription": {
-    "message": "Record the current YouTube tab to M4A or WAV without a microphone."
+    "message": "Record YouTube tab audio as M4A or WAV and optionally block YouTube ads. No microphone required."
   },
   "openPanel": {
-    "message": "Open recording sidebar"
+    "message": "Open TubeAir"
   },
   "hero": {
-    "message": "Tab audio recorder"
+    "message": "YouTube audio & ad blocking"
   },
   "settingsTab": {
     "message": "Settings"
