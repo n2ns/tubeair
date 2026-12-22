@@ -124,3 +124,7 @@ HEADED=1 YT_LIVE=1 node tools/chrome-e2e.mjs
 </details>
 
 发布前确保 [package.json](./package.json) 与 [manifest.json](./extension/manifest.json) 的版本一致。提交并推送代码后，推送对应的 `v主版本.次版本.修订号` 标签。[发布工作流](./.github/workflows/release.yml) 会核对版本、执行检查和测试、打包扩展，并生成更新日志和 GitHub Release。该工作流不会上传到 Chrome 应用商店。
+
+## 许可证
+
+本项目采用 [MIT 许可证](./LICENSE)。
