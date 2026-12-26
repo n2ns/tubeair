@@ -1,18 +1,27 @@
 # TubeAir
 
-[![最新版本](https://img.shields.io/github/v/release/n2ns/tubeair)](https://github.com/n2ns/tubeair/releases/latest)
-[![GitHub Actions 发布状态](https://github.com/n2ns/tubeair/actions/workflows/release.yml/badge.svg)](https://github.com/n2ns/tubeair/actions/workflows/release.yml)
-
-**[下载最新版](https://github.com/n2ns/tubeair/releases/latest)** · [直接下载 TubeAir v0.9.0 ZIP](https://github.com/n2ns/tubeair/releases/download/v0.9.0/TubeAir-v0.9.0.zip) · [安装说明](#安装与更新) · [使用方法](#使用方法)
-
 TubeAir 是一款适用于 **Chrome 116+** 的 YouTube 扩展。你可以在侧边栏录制视频中的一段声音，或从头录到结尾。广告屏蔽可单独开启，无需录音。
+
+[![Release](https://img.shields.io/github/v/release/n2ns/tubeair?style=flat&label=Release&color=007ec6)](https://github.com/n2ns/tubeair/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/n2ns/tubeair/total?style=flat&label=Downloads&color=2ea44f)](https://github.com/n2ns/tubeair/releases)
+[![License](https://img.shields.io/github/license/n2ns/tubeair?style=flat&label=License&color=64748b)](https://github.com/n2ns/tubeair/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/n2ns/tubeair?style=flat&label=Stars&color=e3b341&logo=github&cacheSeconds=300)](#-star-增长记录)
+
+**[下载最新版](https://github.com/n2ns/tubeair/releases/latest)** · [安装说明](#安装与更新) · [录制片段](#录制片段) · [常见问题](#常见问题)
+
+<p align="center">
+  <img src="docs/images/recording.png" width="40%" alt="TubeAir 录音面板显示已录时长和停止并保存按钮">
+  <img src="docs/images/history.png" width="40%" alt="录制历史列出文件格式、来源和在文件夹中显示的入口">
+</p>
+
+*扩展侧边栏预览，录音状态和历史记录使用示例数据。*
 
 ## 主要功能
 
 | 功能 | 用法 |
 | --- | --- |
 | 片段录音 | 手动开始和停止，可选在录音开始时同步播放暂停的视频。 |
-| 录完整首 | 从头播放当前视频，播放结束后自动保存。 |
+| 录完整首 | 从头播放普通视频，结束后自动保存。单次录音上限为 M4A 20 分钟、WAV 5 分钟，需为开始和结束预留 4.5 秒。 |
 | 音频导出 | 选择 M4A 或 WAV，指定下载子目录，或每次保存时选择位置。 |
 | 广告屏蔽 | 拦截部分广告请求，过滤播放器中的广告数据，隐藏常见页面广告位。 |
 | 录制历史 | 查看最近 50 次保存记录，跳回原视频或在文件夹中查看录音。 |
@@ -47,7 +56,7 @@ TubeAir 只录制所选标签页的播放声，不使用麦克风。录音由 Ch
 
 在普通 YouTube 视频页点击「录完整首」。视频会回到开头，播放结束后自动保存。临时暂停或缓冲不会触发保存。
 
-此模式不支持播放列表、直播、循环播放或 Shorts。整首录制也受下方的时长限制，请为录音启动和结束预留几秒。
+此模式不支持播放列表、直播、循环播放或 Shorts。请确认视频时长加上 4.5 秒的录制余量，不超过[所选格式的单次录音上限](#设置格式与保存位置)。
 
 ### 设置格式与保存位置
 
@@ -79,6 +88,8 @@ TubeAir 只录制所选标签页的播放声，不使用麦克风。录音由 Ch
 [实测报告](./reports/youtube-ad-test.md) 和 [脱敏采样记录](./reports/youtube-ad-evidence.json) 分别记录了真实播放、站内换片、中插广告安排和主动网络探测。测试请求被拦截不代表每个广告位都会实际投放广告。
 
 </details>
+
+⭐ 如果 TubeAir 帮你保存了需要的音频片段，欢迎在 [GitHub 上给 TubeAir 点个 Star](https://github.com/n2ns/tubeair)。
 
 ## 常见问题
 
@@ -124,6 +135,19 @@ HEADED=1 YT_LIVE=1 node tools/chrome-e2e.mjs
 </details>
 
 发布前确保 [package.json](./package.json) 与 [manifest.json](./extension/manifest.json) 的版本一致。提交并推送代码后，推送对应的 `v主版本.次版本.修订号` 标签。[发布工作流](./.github/workflows/release.yml) 会核对版本、执行检查和测试、打包扩展，并生成更新日志和 GitHub Release。该工作流不会上传到 Chrome 应用商店。
+
+## N2NS Lab 的其他项目
+
+- [WideMark](https://github.com/n2ns/chrome-widemark) — 在 Chrome 侧边栏搜索和整理书签。
+
+## ⭐ Star 增长记录
+
+<a href="https://www.star-history.com/#n2ns/tubeair&amp;Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=n2ns/tubeair&amp;type=Date&amp;theme=dark">
+    <img src="https://api.star-history.com/svg?repos=n2ns/tubeair&amp;type=Date" alt="TubeAir Star 增长记录" width="100%">
+  </picture>
+</a>
 
 ## 许可证
 
